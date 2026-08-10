@@ -2,10 +2,9 @@
   "name": "ebac_talks",
   "version": "1.0.0",
   "description": "",
-  "main": "dist/main.js",
-  "module": "dist/module.js",
   "scripts": {
     "dev": "parcel src/index.html src/styles/main.scss src/scripts/main.js",
+    "build": "parcel build src/index.html",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
@@ -15,6 +14,7 @@
   "devDependencies": {
     "@parcel/transformer-sass": "^2.16.4",
     "parcel": "^2.16.4",
+    "sass": "^1.101.0",
     "sharp": "^0.33.5"
   }
 }
